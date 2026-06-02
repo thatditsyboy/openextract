@@ -1,9 +1,9 @@
 version = 1
-revision = 2
+revision = 3
 requires-python = ">=3.12"
 
 [options]
-exclude-newer = "2026-05-15T00:00:00Z"
+exclude-newer = "2026-06-01T00:00:00Z"
 
 [[package]]
 name = "aiohappyeyeballs"
